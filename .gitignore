@@ -4,6 +4,7 @@
 .env.*
 !.env.example
 /dist/
+/releases/
 /work/
 __pycache__/
 /PUBLISHING.md
